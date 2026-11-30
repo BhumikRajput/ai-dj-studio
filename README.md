@@ -4,6 +4,13 @@ Shared listening rooms: queue + upvotes, chat with a rolling mood score, Soundcl
 
 Stack: MongoDB, Express, React (Vite), Socket.io.
 
+## Live demo
+
+- **App:** [https://ai-dj-studio-eight.vercel.app](https://ai-dj-studio-eight.vercel.app)
+- **API health:** [https://ai-dj-studio-api.onrender.com/api/health](https://ai-dj-studio-api.onrender.com/api/health)
+
+Frontend on Vercel; API, Socket.io, and track media on Render. The free Render tier may sleep when idle—the first request after a while can take up to a minute to wake.
+
 ## Setup
 
 Node 20+ and a MongoDB Atlas cluster (free tier is fine).
