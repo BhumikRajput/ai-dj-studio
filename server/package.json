@@ -1,0 +1,31 @@
+{
+  "name": "ai-dj-studio-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/scripts/seed.js",
+    "seed:merge": "node src/scripts/seed-merge.js",
+    "seed:admin": "node src/scripts/seed-admin.js",
+    "seed:reset-tracks": "node src/scripts/reset-demo-tracks.js",
+    "seed:reset-db": "node src/scripts/reset-database.js",
+    "db:drop-legacy-queue-events": "node src/scripts/drop-legacy-queue-events.js",
+    "test": "node --test src/**/*.test.js",
+    "load:votes": "node src/scripts/load-socket-votes.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "passport-local": "^1.0.0",
+    "socket.io": "^4.8.1",
+    "vader-sentiment": "^1.1.3"
+  }
+}
